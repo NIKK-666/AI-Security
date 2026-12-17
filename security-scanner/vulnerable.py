@@ -16,7 +16,7 @@ def process_input(user_input):
     os.system(f"echo {user_input}")
 
 DB_PASSWORD = "password123"
-API_SECRET = "sk-live-abcd1234"
+API_SECRET = "secret_key"
 
 def connect_to_database():
     return f"Connecting with password: {DB_PASSWORD}"
