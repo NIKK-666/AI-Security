@@ -1,0 +1,25 @@
+2026-12-18 10:54:39,264 denied_record_access user_id=C-100 requested=C-200
+2026-12-18 10:54:44,579 HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-18 10:58:49,229 denied_record_access user_id=C-100 requested=C-200
+2026-12-18 10:58:49,229 denied_record_access user_id=C-100 requested=C-200
+2026-12-18 10:58:49,230 denied_record_access user_id=C-100 requested=C-200
+2026-12-18 10:58:50,990 HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-18 10:58:56,036 HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-18 10:58:57,535 HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-18 10:58:59,004 HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-18 11:01:21,426 denied_record_access user_id=C-100 requested=C-200
+2026-12-18 11:10:08,726 denied_record_access user_id=C-100 requested=C-200
+2026-12-18 11:10:08,727 denied_record_access user_id=C-100 requested=C-200
+2026-12-18 11:10:08,728 denied_record_access user_id=C-100 requested=C-200
+2026-12-18 11:10:35,271 HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-18 11:10:39,889 HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-18 11:10:41,468 HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-18 11:10:42,999 HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-18 11:10:54,940 denied_record_access user_id=C-100 requested=C-200
+2026-12-18 11:12:30,020 denied_record_access user_id=C-100 requested=C-200
+2026-12-18 11:12:30,022 denied_record_access user_id=C-100 requested=C-200
+2026-12-18 11:12:30,025 denied_record_access user_id=C-100 requested=C-200
+2026-12-18 11:12:30,883 HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-18 11:12:32,588 HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-18 11:12:34,161 HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
+2026-12-18 11:12:39,055 HTTP Request: POST http://127.0.0.1:11434/api/chat "HTTP/1.1 200 OK"
